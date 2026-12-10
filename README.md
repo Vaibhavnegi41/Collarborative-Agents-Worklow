@@ -241,16 +241,6 @@ collaborative-agents-workflows/
 
 ---
 
-## 🗺️ Roadmap
-
-- [ ] Add persistent memory across sessions
-- [ ] Integrate MCP tool servers
-- [ ] Add agent-to-agent (A2A) communication example
-- [ ] Deploy to Cloud Run / Vertex AI Agent Engine
-- [ ] Add observability and tracing dashboards
-
----
-
 
 ## 🙏 Acknowledgements
 
