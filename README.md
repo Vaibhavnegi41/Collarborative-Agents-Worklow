@@ -10,7 +10,6 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
-[Features](#-features) • [Architecture](#-architecture) • [Quick Start](#-quick-start) • [Workflows](#-workflows) • [Project Structure](#-project-structure) • [Contributing](#-contributing)
 
 </div>
 
